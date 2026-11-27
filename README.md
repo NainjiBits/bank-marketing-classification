@@ -93,6 +93,9 @@ Logistic Regression may be preferable when identifying as many potential subscri
 
 The final model choice should depend on the business objective and the relative costs of false-positive and false-negative predictions.
 
+Decision Tree: Achieved a recall of 0.5681, identifying a relatively large proportion of actual positive subscribers. However, its precision of 0.2752 and F1-score of 0.3708 indicate a higher number of false positives.
+
+Gaussian Naive Bayes: Achieved an accuracy of 0.8466 and F1-score of 0.4003. It provides a more balanced precision-recall trade-off than KNN, although its overall performance is below Random Forest.
 ## 10. Project Structure
 
 ```text
